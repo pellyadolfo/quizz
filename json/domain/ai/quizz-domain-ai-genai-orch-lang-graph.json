@@ -1,0 +1,34 @@
+{
+	"LangGraph": "SECTION",
+	"LangGraph - description": "LangGraph is a low-level orchestration framework and runtime for long-running, stateful agents.",
+	"LangGraph - orchestration": "LangGraph focuses on orchestration capabilities such as durable execution, streaming, and human-in-the-loop. It does not prescribe prompts or agent architecture.",
+	"LangGraph - workflow": "You define workflows as graphs of shared state, nodes, and edges, and can mix deterministic steps with LLM-driven steps in the same graph.",
+	"LangGraph - workflow - stateful": "LangGraph provides the runtime primitives for stateful, long-running workflows.",
+	"LangGraph - workflow - steps": "Deterministic and agentic steps: Combine hand-coded nodes with model-driven nodes in one graph.",
+
+	"LangGraph - data": "SECTION",
+	"LangGraph - data - model": "",
+	"LangGraph - data - state": "",
+	"LangGraph - data - memory": "Memory: Short-term thread state and longer-term memory across sessions.",
+	"LangGraph - data - persistence": "Persistence: Checkpoint state and resume after failures or pauses.",
+	"LangGraph - data - persistence - checkpointers": "Checkpointers persist a thread’s graph state as checkpoints. Use them for short-term, thread-scoped memory, including conversation continuity, human-in-the-loop workflows, time travel, and fault tolerance.",
+	"LangGraph - data - persistence - stores": "Stores persist application-defined data outside the graph state. Use them for long-term, cross-thread memory, including user preferences, facts, and shared knowledge.",
+
+	"LangGraph - logic": "SECTION",
+	"LangGraph - logic - node": "The model node calls the LLM and decides whether to call a tool.",
+	"LangGraph - logic - subgraphs": "A subgraph is a graph that is used as a node in another graph.",
+	"LangGraph - logic - tools": "The tool node calls the tools and returns the results.",
+	"LangGraph - logic - streaming": "LangGraph graphs expose the stream method to yield streamed outputs as iterators. Streaming: Stream tokens, state updates, and other events as the graph runs.",
+	"LangGraph - logic - interrupts": "Interrupts allow you to pause graph execution at specific points and wait for external input before continuing.",
+	"LangGraph - logic - fault": "When a node fails—from a slow external API, a transient network error, or an unhandled exception—LangGraph gives you three composable mechanisms to respond:",
+	"LangGraph - logic - fault - retries": "Retries: automatically re-run failed attempts based on exception type and backoff settings",
+	"LangGraph - logic - fault - timeouts": "Timeouts: cap how long a single attempt may run",
+	"LangGraph - logic - fault - error": "Error handling: run a recovery function after all retries are exhausted",
+	"LangGraph - logic - end": "The conditional edge function routes to the tool node or to the end, depending on whether the LLM made a tool call.",
+	"LangGraph - logic - HITL": "Human-in-the-loop: Pause execution, inspect or edit state, then continue.",
+
+	"LangGraph - cicd": ".",
+	"LangGraph - cicd - run": ".",
+	"LangGraph - cicd - observability": "."
+
+}

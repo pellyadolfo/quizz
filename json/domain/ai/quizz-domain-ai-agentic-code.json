@@ -6,7 +6,9 @@
 	"GenAI - Code - Agents": "SECTION",
 
 	"GenAI - Code - Orchestrators": "SECTION",
-	"GenAI - Code - Orchestrators - KiloCode": "",
+	"GenAI - Code - Orchestrators - KiloCode": "•Kilo Code originally forked from Roo Code, which itself was a popular fork of Cline.",
+	"GenAI - Code - Orchestrators - KiloCode - features": "",
+	"GenAI - Code - Orchestrators - KiloCode - features - typescript": "",
 	"GenAI - Code - Orchestrators - KiloCode - global - env - commands": "",
 	"GenAI - Code - Orchestrators - KiloCode - global - env - commands - /model": "/model – Opens an inline menu to inspect, list, or switch the current AI LLM model brain handling your prompts.",
 	"GenAI - Code - Orchestrators - KiloCode - global - env - commands - /mode": "/mode – Swaps agent behavioral modes instantly (e.g., /mode architect or /mode code).",
@@ -53,6 +55,7 @@
 	"GenAI - Code - Orchestrators - KiloCode - run - mode - code": "It looks at your prompt and immediately assumes you want it to modify, delete, or create actual source files in your codebase. It skips high-level architectural debates or planning documentation and goes straight to editing. • It automatically triggers its internal tools to read your file tree, patch lines of code, and execute terminal test commands to verify its changes.",
 	"GenAI - Code - Orchestrators - KiloCode - run - mode - code - run - kilo run 'your instruction'": "kilo run 'your instruction' – One-shot execution mode. It processes a single instruction directly from your shell and exits.",
 	"GenAI - Code - Orchestrators - KiloCode - run - mode - architect": "In Architect Mode, Kilo is structurally blocked from writing raw application code immediately. Instead, it shifts its entire focus to analyzing your requirements, mapping file dependencies, and outputting technical blueprints.",
+	"GenAI - Code - Orchestrators - KiloCode - run - mode - architect - deprecated": "In Kilo Code v7.x, the traditional Architect mode was removed and replaced by Agent Plan mode.",
 	"GenAI - Code - Orchestrators - KiloCode - run - mode - architect - pipeline": "Once your workspace is configured, your daily routine moves away from loose conversational prompts and follows a rigid, step-by-step command pipeline:",
 	"GenAI - Code - Orchestrators - KiloCode - run - mode - architect - pipeline - SPECIFICATION": "Write the Spec: You manually define your requirements or features inside SPECIFICATION.md.",
 	"GenAI - Code - Orchestrators - KiloCode - run - mode - architect - pipeline - arch": "Generate the Architectural Plan: Run Kilo and instruct it to build a technical blueprint based on your spec:",
@@ -76,5 +79,22 @@
 	"GenAI - Code - Orchestrators - KiloCode - stats - data - commands - /export": "/export – Generates and saves a clean Markdown .md text transcript file of your entire active conversation locally.",
 	"GenAI - Code - Orchestrators - KiloCode - stats - data - commands - /copy": "/copy – Copies the exact plain text block of the most recent AI response to your system clipboard.",
 	"GenAI - Code - Orchestrators - KiloCode - stats - data - commands - /share": "/share – Generates a shareable cloud URL snapshot link to securely show your session history to others.",
-	"GenAI - Code - Orchestrators - KiloCode - stats - data - commands - /diff": "• /diff – Spawns an interactive side-by-side terminal diff viewer showing every edit the agent has currently staged."
+	"GenAI - Code - Orchestrators - KiloCode - stats - data - commands - /diff": "• /diff – Spawns an interactive side-by-side terminal diff viewer showing every edit the agent has currently staged.",
+
+	"GenAI - Code - SDD - SpecKit": "SECTION",
+	"GenAI - Code - SDD - SpecKit - features": "",
+	"GenAI - Code - SDD - SpecKit - features - no hallucinations": "",
+	"GenAI - Code - SDD - SpecKit - features - python": "",
+	"GenAI - Code - SDD - SpecKit - start": "specify init .",
+	"GenAI - Code - SDD - SpecKit - start - /speckit.constitution": "Define core project rules, non-negotiables, programming languages, and framework limitations. Creates constitution.md",
+	"GenAI - Code - SDD - SpecKit - start - /speckit.specify": "Feed Kilo your user-story/app features (e.g., '/specify Build a basic budget calculator'. Creates spec.md",
+	"GenAI - Code - SDD - SpecKit - start - /speckit.clarify": "Optional. Kilo reviews your spec and asks questions about edge cases or design preferences. Refined spec.md",
+	"GenAI - Code - SDD - SpecKit - start - /speckit.plan": "Switches Kilo to its dedicated architectural planning sequence to map tech stack choices. Create plan.md",
+	"GenAI - Code - SDD - SpecKit - start - /speckit.tasks": "Automatically cuts the architectural plan down into discrete, sequenced atomic coding steps. Create tasks.md",
+	"GenAI - Code - SDD - SpecKit - start - /speckit.implement": "Triggers the coding agent loop to read tasks.md and systematically generate your actual app code. Your working App!",
+	"GenAI - Code - SDD - SpecKit - start - /speckit.converge": "Assess the codebase and append remaining work as tasks ",
+	"GenAI - Code - SDD - SpecKit - start - /speckit.analyze": "Optional. Cross-artifact consistency & alignment report (after /speckit.tasks, before /speckit.implement)",
+	"GenAI - Code - SDD - SpecKit - start - /speckit.checklist": "Optional. Generate quality checklists to validate requirements completeness, clarity, and consistency (after /speckit.plan)",
+	"GenAI - Code - SDD - SpecKit ": ""
+ 
 }
